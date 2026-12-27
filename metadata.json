@@ -1,0 +1,6 @@
+{
+  "name": "Springout Private Schools CMS",
+  "description": "WordPress-style Content Management System and public website for Springout Private Schools — a nurturing learning community built on godliness, diligence and a love of learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

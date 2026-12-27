@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "./styles/springout-public.css";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 92px;
+  }
+  body {
+    margin: 0;
+    font-family: 'Manrope', 'DM Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
